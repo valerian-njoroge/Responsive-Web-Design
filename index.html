@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Layout Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <h1>My Responsive Webpage</h1>
+  </header>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Layout (Grid: Content + Sidebar) -->
+  <main class="main-grid">
+    <!-- Content Section -->
+    <section class="content">
+      <h2>Welcome</h2>
+      <p>
+        This is a demonstration of using <strong>CSS Grid</strong> for the main layout 
+        and <strong>Flexbox</strong> for navigation and cards.
+      </p>
+
+      <!-- Flexbox Cards -->
+      <div class="card-container">
+        <div class="card">
+          <h3>Card One</h3>
+          <p>Flexbox makes alignment simple and responsive.</p>
+        </div>
+        <div class="card">
+          <h3>Card Two</h3>
+          <p>Cards automatically adjust their layout at breakpoints.</p>
+        </div>
+        <div class="card">
+          <h3>Card Three</h3>
+          <p>Resize the window to see how the grid and flex adapt.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2>Sidebar</h2>
+      <p>This is the sidebar content. It sits beside the main content on larger screens, but stacks below on smaller devices.</p>
+    </aside>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 My Responsive Webpage</p>
+  </footer>
+</body>
+</html>
